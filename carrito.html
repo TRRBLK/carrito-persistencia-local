@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Carrito de Compras</title>
+  <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
+</head>
+<body>
+
+<div class="container my-5">
+  <h1>Tu carrito</h1>
+
+  <a href="productos.html" class="btn btn-link mb-3"><= Seguir comprando</a>
+
+  <div id="listaCarrito"></div>
+
+  <h3 class="mt-4">
+    Total: $<span id="total">0</span>
+  </h3>
+
+  <div class="mt-3 metodos-pago">
+    <p>Métodos de pago aceptados:</p>
+    <img src="src/img/paypal.png" alt="PayPal">
+    <img src="src/img/visa.png" alt="Visa">
+    <img src="src/img/mastercard.png" alt="MasterCard">
+  </div>
+
+  <button id="comprar" class="btn btn-success mt-3">Finalizar compra</button>
+</div>
+
+<script src="src/js/CarritoController.js"></script>
+<script src="src/js/carrito.js"></script>
+</body>
+</html>
